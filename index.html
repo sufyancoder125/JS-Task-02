@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      var num = +prompt("enter your number");
+      if (num > 0) {
+        alert("Positive number");
+      } else if (num < 0) {
+        alert("Negative number");
+      } else {
+        alert("Zero");
+      }
+
+      var age = +prompt("Enter Your age:");
+
+      if (age >= 0 && age <= 12) {
+        alert("Category: Child");
+      } else if (age >= 13 && age <= 19) {
+        alert("Category: Teenager");
+      } else if (age >= 20 && age <= 59) {
+        alert("Category: Adult");
+      } else if (age >= 60) {
+        alert("Category: Senior Citizen");
+      } else {
+        alert("Invalid age!");
+      }
+
+      var temp = +prompt(" enter your Temperature:");
+
+      if (temp < 0) {
+        alert("Freezing cold!");
+      } else if (temp >= 0 && temp <= 15) {
+        alert("Cold weather");
+      } else if (temp >= 16 && temp <= 30) {
+        alert("Pleasant day");
+      } else if (temp > 30) {
+        alert("Hot day");
+      } else {
+        alert("Invalid temperature!");
+      }
+
+      var marks = +prompt("Enter your marks (0-100):");
+
+      if (marks >= 90 && marks <= 100) {
+        alert("Grade: A");
+      } else if (marks >= 80 && marks <= 89) {
+        alert("Grade: B");
+      } else if (marks >= 70 && marks <= 79) {
+        alert("Grade: C");
+      } else if (marks >= 60 && marks <= 69) {
+        alert("Grade: D");
+      } else if (marks < 60 && marks >= 0) {
+        alert("Grade: Fail");
+      } else {
+        alert("Invalid Marks!");
+      }
+
+      var light = prompt("Enter Your Trafic Light Color (red, yellow, green):");
+
+      light = light.toLowerCase();
+
+      if (light === "red") {
+        alert("Stop");
+      } else if (light === "yellow") {
+        alert("Get ready");
+      } else if (light === "green") {
+        alert("Go");
+      } else {
+        alert("Invalid signal");
+      }
+
+      var num = +prompt("Enter your Number (1-7):");
+
+      if (num === 1) {
+        alert("Monday");
+      } else if (num === 2) {
+        alert("Tuesday");
+      } else if (num === 3) {
+        alert("Wednesday");
+      } else if (num === 4) {
+        alert("Thursday");
+      } else if (num === 5) {
+        alert("Friday");
+      } else if (num === 6) {
+        alert("Saturday");
+      } else if (num === 7) {
+        alert("Sunday");
+      } else {
+        alert("Invalid day");
+      }
+
+      var pass = prompt("Password enter karein:");
+
+      var length = pass.length;
+
+      if (length < 6) {
+        alert("Weak password");
+      } else if (length >= 6 && length <= 10) {
+        alert("Moderate password");
+      } else if (length > 10) {
+        alert("Strong password");
+      } else {
+        alert("Invalid input");
+      }
+
+      var units = +prompt("enter Electricity units:");
+
+      if (units >= 0 && units <= 100) {
+        alert("Rate: $5 per unit");
+      } else if (units >= 101 && units <= 200) {
+        alert("Rate: $7 per unit");
+      } else if (units >= 201 && units <= 500) {
+        alert("Rate: $10 per unit");
+      } else if (units > 500) {
+        alert("Rate: $12 per unit");
+      } else {
+        alert("Invalid units!");
+      }
+      var bmi = +prompt("enter your BMI value:");
+
+      if (bmi < 18.5) {
+        alert("Underweight");
+      } else if (bmi >= 18.5 && bmi <= 24.9) {
+        alert("Normal");
+      } else if (bmi >= 25 && bmi <= 29.9) {
+        alert("Overweight");
+      } else if (bmi >= 30) {
+        alert("Obese");
+      } else {
+        alert("Invalid BMI value");
+      }
+
+      var attendance = +prompt("enter your attendance percentage:");
+
+      if (attendance >= 75) {
+        alert("Eligible for exam");
+      } else if (attendance >= 60 && attendance <= 74) {
+        alert("Warning: Attend more classes");
+      } else if (attendance < 60 && attendance >= 0) {
+        alert("Not eligible for exam");
+      } else {
+        alert("Invalid percentage");
+      }
+    </script>
+  </body>
+</html>
